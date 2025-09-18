@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Helping Hands Nonprofit</title>
+<style>
+  /* Background and fonts */
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1350&q=80') no-repeat center center fixed;
+    background-size: cover;
+  }
+  header {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 3em;
+    letter-spacing: 3px;
+  }
+  nav {
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+  }
+  nav a {
+    color: #ffd700;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+  }
+  nav a:hover {
+    background: #ffd700;
+    color: #000;
+    transition: 0.3s ease;
+  }
+  section {
+    background: rgba(0, 0, 0, 0.6);
+    margin: 30px auto;
+    max-width: 900px;
+    padding: 20px 40px;
+    border-radius: 12px;
+  }
+  h2 {
+    border-bottom: 2px solid #ffd700;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+  }
+  p {
+    font-size: 1.1em;
+    line-height: 1.5em;
+  }
+  /* Donate button styling */
+  .donate-section form {
+    text-align: center;
+    margin-top: 15px;
+  }
+  /* Footer */
+  footer {
+    background: rgba(0,0,0,0.7);
+    text-align: center;
+    padding: 12px;
+    font-size: 0.9em;
+    color: #ccc;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+  }
+  /* Responsive */
+  @media (max-width: 600px) {
+    nav {
+      flex-direction: column;
+    }
+    nav a {
+      padding: 12px;
+    }
+    section {
+      padding: 20px 15px;
+      margin: 15px 10px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Helping Hands</h1>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#donate">Donate</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <h2>Welcome to Helping Hands</h2>
+  <p>Our mission is to empower communities and bring positive change through dedicated programs and your generous support.</p>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Helping Hands is a nonprofit organization focused on providing education, healthcare, and essential resources to underprivileged communities worldwide.</p>
+</section>
+
+<section id="donate" class="donate-section">
+  <h2>Donate Now</h2>
+  <p>Your contribution helps us continue our vital work. Every dollar counts!</p>
+  <form action="https://www.paypal.com/donate" method="post" target="_top">
+    <input type="hidden" name="business" value="YOUR_PAYPAL_BUSINESS_EMAIL" />
+    <input type="hidden" name="no_recurring" value="0" />
+    <input type="hidden" name="currency_code" value="USD" />
+    <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" 
+           border="0" name="submit" title="Donate with PayPal" 
+           alt="Donate with PayPal button" />
+    <img alt="" border="0" src="https://www.paypal.com/en_US/i/scr/pixel.gif" 
+         width="1" height="1" />
+  </form>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: info@helpinghands.org</p>
+  <p>Phone: +1 (555) 123-4567</p>
+  <p>Address: 123 Charity Ave, Hope City, USA</p>
+</section>
+
+<footer>
+  &copy; 2025 Helping Hands Nonprofit. All rights reserved.
+</footer>
+
+</body>
+</html>
